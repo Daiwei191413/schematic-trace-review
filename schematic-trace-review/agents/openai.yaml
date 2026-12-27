@@ -1,0 +1,4 @@
+interface:
+  display_name: "原理图审查与逐脚对照"
+  short_description: "从原图核查跨页连接、使能驱动和器件属性，按物理脚对比版本"
+  default_prompt: "请用 $schematic-trace-review 只读审查这份原理图，核查关键控制线，区分已证实问题和待核项。"
